@@ -1,28 +1,28 @@
 {
-  "version": "2.2.0",
-  "updatedAt": "2026-11-26",
+  "version": "2.3.0",
+  "updatedAt": "2026-12-06",
   "profile": {
     "fullName": "Muhammad Ryan Fadliansyah",
     "nickname": "Fadli",
     "headline": {
-      "en": "Creative Producer & AI-Assisted Video Strategist",
-      "id": "Creative Producer & Strategi Konten Video Berbasis AI"
+      "en": "Creative Producer, Video Editor & Live Broadcast Host",
+      "id": "Creative Producer, Video Editor & Host Live Streaming"
     },
     "availabilityBadge": {
-      "en": "Available for Remote Teams & EU Relocation",
-      "id": "Tersedia untuk Tim Remote Global & Relokasi Eropa"
+      "en": "Open for Freelance, WFH / Remote & Creative Roles (NIB KBLI 73100)",
+      "id": "Tersedia untuk Freelance, WFH / Remote & Tim Kreatif (NIB KBLI 73100)"
     },
     "location": {
-      "en": "Jakarta, Indonesia",
-      "id": "Jakarta, Indonesia"
+      "en": "Jakarta Timur / Subang, Indonesia",
+      "id": "Jakarta Timur / Subang, Indonesia"
     },
     "bio": {
-      "en": "Creative Producer combining 5+ years of video directing, short-form retention editing, studio audio engineering, and operations management. Scaled Hoki Jaya Motor from zero to 120K+ TikTok followers and 5M+ organic views, produced commercial reels for SanDisk (@eaonlineofficial), launched monetized YouTube music channels, and built AI-powered web tools like Malesan (malesan.my.id).",
-      "id": "Creative Producer dengan 5+ tahun pengalaman mengarahkan produksi video, editing short-form, rekayasa audio studio, dan manajemen operasional. Membangun TikTok Hoki Jaya Motor hingga 120K+ followers & 5M+ views organik, memproduksi konten komersial SanDisk (@eaonlineofficial), merintis channel musik YouTube termonetisasi, serta membangun web AI seperti Malesan (malesan.my.id)."
+      "en": "Creative Producer & Video Editor with 5+ years of hands-on short-form retention editing, TikTok LIVE Studio broadcasting, multi-cam studio audio-video, and AI production workflows. Scaled Hoki Jaya Motor from zero to 118.1K+ TikTok followers, 19.6K Instagram followers, and 10M+ combined views (285+ CapCut edits; 31.7K Live views & 553.6K likes in 60 days), produced SanDisk (@eaonlineofficial) commercial reels, launched monetized YouTube music channels, and built Malesan (malesan.my.id) under verified business NIB 0512260083592 (KBLI 73100).",
+      "id": "Creative Producer & Video Editor dengan 5+ tahun pengalaman editing retensi short-form, siaran langsung TikTok LIVE Studio, produksi audio-video multi-kamera, dan alur kerja AI. Membesarkan Hoki Jaya Motor dari nol hingga 118,1K+ followers TikTok, 19,6K followers IG, dan 10 Juta+ total views (285+ proyek CapCut; 31,7K views Live & 553,6K likes dalam 60 hari), memproduksi iklan SanDisk (@eaonlineofficial), merintis channel musik YouTube termonetisasi, serta membangun Malesan (malesan.my.id) berlegalitas NIB 0512260083592 (KBLI 73100)."
     },
     "targetLocation": {
-      "en": "Remote Worldwide / Amsterdam, Netherlands",
-      "id": "Remote Global / Amsterdam, Belanda"
+      "en": "WFH / Remote Worldwide (UTC+7 Jakarta)",
+      "id": "WFH / Remote Global & Jakarta (UTC+7)"
     },
     "avatarUrl": "/images/profile-main.png",
     "email": "vadlyvldr@gmail.com",
@@ -42,38 +42,38 @@
   "metrics": [
     {
       "id": "m-followers",
-      "value": "120K+",
+      "value": "118.1K+",
       "label": {
-        "en": "TikTok Followers Built",
-        "id": "Followers TikTok Organik"
+        "en": "TikTok Followers & 10M+ Views",
+        "id": "Followers TikTok & 10 Jt+ Views"
       },
       "sub": {
-        "en": "Grown from 0 for @hjm_hokijayamotor",
-        "id": "Dibangun dari 0 untuk @hjm_hokijayamotor"
+        "en": "1.9M/yr TikTok Studio, 19.6K IG & 285+ CapCut edits",
+        "id": "1,9 Jt/thn TikTok Studio, 19,6K IG & 285+ proyek CapCut"
       }
     },
     {
-      "id": "m-views",
-      "value": "5M+",
+      "id": "m-live",
+      "value": "31.7K",
       "label": {
-        "en": "Organic Short-Form Views",
-        "id": "Views Organik Short-Form"
+        "en": "Live Views & 553.6K Likes",
+        "id": "Views Live & 553,6K Likes"
       },
       "sub": {
-        "en": "Retention hooks, pacing & reels distribution",
-        "id": "Optimasi hook, ritme edit & distribusi reels"
+        "en": "15h 40m broadcast (60d) via LIVE Studio • 0% drops",
+        "id": "15j 40m siaran (60h) TikTok LIVE Studio • 0% drops"
       }
     },
     {
       "id": "m-years",
       "value": "5+ Yrs",
       "label": {
-        "en": "Video, Audio & Ops",
-        "id": "Tahun Produksi & Ops"
+        "en": "Video, Live, Audio & AI",
+        "id": "Tahun Video, Live & AI"
       },
       "sub": {
-        "en": "Premiere Pro, CapCut, Studio One & OBS",
-        "id": "Premiere Pro, CapCut, Studio One & OBS"
+        "en": "Premiere Pro, CapCut, OBS & NIB KBLI 73100",
+        "id": "Premiere Pro, CapCut, OBS & NIB KBLI 73100"
       }
     }
   ],
@@ -119,14 +119,14 @@
       "reelMeta": {
         "handle": "@hjm_hokijayamotor",
         "hookCue": {
-          "en": "0 → 120K+ Followers",
-          "id": "0 → 120K+ Followers"
+          "en": "0 → 118.1K+ Followers",
+          "id": "0 → 118,1K+ Followers"
         },
-        "durationLabel": "5M+ Organic Views",
+        "durationLabel": "10M+ Combined Views",
         "ratioLabel": "TikTok & IG Reels",
         "aspectNote": {
-          "en": "Full short-form engine from hook scripting to daily vertical publishing.",
-          "id": "Sistem produksi short-form utuh dari naskah hook hingga publikasi harian."
+          "en": "285+ CapCut multi-layer edits • 1.9M/yr TikTok Studio & 1.3M IG 90d reach.",
+          "id": "285+ proyek CapCut multi-layer • 1,9 Jt/thn TikTok Studio & 1,3 Jt jangkauan IG."
         }
       },
       "visible": true,
@@ -136,16 +136,16 @@
         "id": "Strategi Short-Form • Pertumbuhan Akun"
       },
       "title": {
-        "en": "Hoki Jaya Motor — Organic Growth System (120K+ Followers)",
-        "id": "Hoki Jaya Motor — Sistem Pertumbuhan Organik (120K+ Followers)"
+        "en": "Hoki Jaya Motor — Organic Growth System (118.1K+ Followers)",
+        "id": "Hoki Jaya Motor — Sistem Pertumbuhan Organik (118,1K+ Followers)"
       },
       "summary": {
-        "en": "Built the automotive brand's TikTok & Instagram channels from zero via repeatable 3-second hook patterns, dynamic pacing, and buyer comment prompts.",
-        "id": "Membangun kanal TikTok & Instagram brand otomotif dari nol lewat pola hook 3 detik yang konsisten, ritme cut cepat, dan interaksi komentar pembeli."
+        "en": "Built TikTok (118.1K followers, 1.9M annual Studio views) and Instagram (19.6K followers, 1.3M 90-day views) from zero via repeatable 3-second hook patterns, 285+ CapCut multi-layer edits, and direct WhatsApp/Maps conversion.",
+        "id": "Membangun TikTok (118,1K followers, 1,9 Jt views/tahun) dan Instagram (19,6K followers, 1,3 Jt views 90 hari) dari nol lewat pola hook 3 detik, 285+ proyek suntingan CapCut, dan konversi WhatsApp bengkel."
       },
       "impact": {
-        "en": "120K+ followers & 5M+ views",
-        "id": "120K+ followers & 5M+ views"
+        "en": "118.1K+ followers & 10M+ views",
+        "id": "118,1K+ followers & 10 Jt+ views"
       },
       "thumbnail": "",
       "primaryUrl": "https://www.tiktok.com/@hjm_hokijayamotor",
@@ -330,6 +330,41 @@
       "tools": ["CapCut", "Cross-Platform Formatting", "Canva"]
     },
     {
+      "id": "cs-tiktok-live-host",
+      "category": "youtube",
+      "visualVariant": "image",
+      "visible": true,
+      "featured": true,
+      "tag": {
+        "en": "Live Streaming & Broadcast Ops • TikTok LIVE",
+        "id": "Siaran Langsung & Operator • TikTok LIVE Studio"
+      },
+      "title": {
+        "en": "Live Host & Technical Operator — TikTok LIVE Studio (31.7K Views / 60d)",
+        "id": "Host Live & Operator Teknis — TikTok LIVE Studio (31,7K Views / 60 Hari)"
+      },
+      "summary": {
+        "en": "Hosted live interactive promos on camera while operating multi-scene TikTok LIVE Studio (10,489 kbps upload, 0% frame drops, 392 active viewers/session) — totaling 31.7K live views, 553.6K likes & 15h 40m airtime over Oct–Dec 2026.",
+        "id": "Memandu siaran langsung interaktif di depan kamera sekaligus mengendalikan teknis TikTok LIVE Studio (10.489 kbps, 0% frame drops, 392 penonton/sesi) — meraih 31,7K views Live, 553,6K likes & 15 jam 40 menit jam tayang dalam 60 hari."
+      },
+      "impact": {
+        "en": "31.7K live views • 553.6K likes",
+        "id": "31,7K views live • 553,6K likes"
+      },
+      "thumbnail": "/images/live-center-60d.jpg",
+      "primaryUrl": "https://drive.google.com/file/d/1JNeebq-VNcM49rop_Vqjl2PPlyKKLyZN/view?usp=sharing",
+      "extraLinks": [
+        {
+          "label": {
+            "en": "Studio BTS Video",
+            "id": "Video BTS Studio"
+          },
+          "url": "https://drive.google.com/file/d/1LLGA2aQmTSeCuNo052gAyjuiHiXeC_U-/view?usp=sharing"
+        }
+      ],
+      "tools": ["TikTok LIVE Studio", "OBS Multi-Scene", "Live Selling & Q&A"]
+    },
+    {
       "id": "cs-damay-singkong",
       "category": "youtube",
       "visualVariant": "image",
@@ -499,8 +534,8 @@
         "id": "Alur Produksi AI: Voiceover, Skrip & Web Tooling"
       },
       "summary": {
-        "en": "Daily practitioner of ElevenLabs for AI voice prototyping alongside agentic coding tools (Antigravity, Claude Code, OpenAI Codex, Hermes Agent) to build full-stack web products like Malesan (malesan.my.id), bilingual roadmaps, and modular CMS tools that speed up creative turnaround.",
-        "id": "Menggunakan ElevenLabs untuk prototipe voiceover/audio AI serta coding agent (Antigravity, Claude Code, OpenAI Codex, Hermes Agent) untuk membangun aplikasi web utuh seperti Malesan (malesan.my.id), peta studi bilingual, dan sistem CMS portofolio guna mempercepat siklus produksi."
+        "en": "Daily practitioner of ElevenLabs for AI voice prototyping alongside agentic coding tools (Antigravity, Claude Code, OpenAI Codex, Hermes Agent) to build full-stack web products like Malesan (malesan.my.id), interactive EdTech apps, and modular CMS platforms that accelerate turnaround.",
+        "id": "Menggunakan ElevenLabs untuk prototipe voiceover/audio AI serta coding agent (Antigravity, Claude Code, OpenAI Codex, Hermes Agent) untuk membangun aplikasi web utuh seperti Malesan (malesan.my.id), platform belajar interaktif, dan sistem CMS portofolio guna mempercepat siklus produksi."
       },
       "impact": {
         "en": "Faster audio, script & web shipping",
@@ -511,10 +546,10 @@
       "extraLinks": [
         {
           "label": {
-            "en": "Netherlands Prep App",
-            "id": "Web Persiapan Belanda"
+            "en": "Interactive EdTech App",
+            "id": "Web Belajar Interaktif"
           },
-          "url": "https://fadligoestoeurope.vercel.app"
+          "url": "https://kuncijawaban.web.id"
         }
       ],
       "tools": ["ElevenLabs", "Antigravity", "Claude Code", "Codex", "Hermes Agent"]
@@ -575,59 +610,30 @@
       "id": "exp-creative-producer",
       "visible": true,
       "period": {
-        "en": "Jan 2024 – May 2026",
-        "id": "Jan 2024 – Mei 2026"
+        "en": "Jan 2024 – Present",
+        "id": "Jan 2024 – Sekarang"
       },
       "role": {
-        "en": "Creative Producer",
-        "id": "Creative Producer"
+        "en": "Creative Producer & Short-Form Video Editor",
+        "id": "Creative Producer & Video Editor Short-Form"
       },
-      "organization": "Hoki Jaya Motor, Damay Musik & Project DMP",
+      "organization": "Hoki Jaya Motor, SanDisk (@eaonlineofficial) & Damay Media",
       "type": {
-        "en": "Brand & Channel Production",
-        "id": "Produksi Brand & Channel"
+        "en": "Brand, E-Commerce & Channel Production",
+        "id": "Produksi Brand, Komersial & Channel"
       },
       "bullets": {
         "en": [
-          "Grew Hoki Jaya Motor TikTok (@hjm_hokijayamotor) and Instagram (@hokijaya_motor) from 0 to 120K+ followers and 5M+ organic views through retention-led short-form video.",
-          "Produced commercial short-form product video for SanDisk Phone Drive featured on EAONLINE Official (@eaonlineofficial).",
-          "Launched and produced multi-cam music sessions for Damay Musik Subang and Project DMP from zero to full YouTube monetization.",
+          "Grew Hoki Jaya Motor TikTok (@hjm_hokijayamotor, 118.1K+ followers, 1.9M annual Studio views) and Instagram (@hokijaya_motor, 19.6K followers, 1.3M 90-day views) from 0 via 285+ CapCut multi-layer edits and 10M+ combined reel views.",
+          "Produced commercial short-form product video for SanDisk Phone Drive featured on EAONLINE Official (@eaonlineofficial, 30.8K+ plays) with accessibility captions.",
+          "Launched and produced multi-cam music sessions for Damay Musik Subang (227+ videos) and Project DMP from zero to full YouTube monetization.",
           "Executed solo end-to-end production as well as coordinated multi-person filming and post-production schedules."
         ],
         "id": [
-          "Membangun akun TikTok (@hjm_hokijayamotor) & Instagram (@hokijaya_motor) Hoki Jaya Motor dari 0 hingga 120K+ followers dan 5 Juta+ views organik.",
-          "Memproduksi video komersial produk SanDisk Phone Drive untuk kanal TikTok resmi distributor EAONLINE Official (@eaonlineofficial).",
-          "Merintis dan memproduksi sesi musik multi-kamera untuk Damay Musik Subang & Project DMP dari nol hingga sukses termonetisasi di YouTube.",
-          "Mampu mengeksekusi proyek secara solo end-to-end maupun memimpin tim produksi."
-        ]
-      }
-    },
-    {
-      "id": "exp-ai-builder",
-      "visible": true,
-      "period": {
-        "en": "2025 – Present",
-        "id": "2025 – Sekarang"
-      },
-      "role": {
-        "en": "AI Workflow & Creative Automation Builder",
-        "id": "AI Workflow & Creative Automation Builder"
-      },
-      "organization": "Independent R&D",
-      "type": {
-        "en": "Workflow Automation & Web Tooling",
-        "id": "Otomasi Alur Kerja & Web Tooling"
-      },
-      "bullets": {
-        "en": [
-          "Built Malesan (malesan.my.id), a full-stack AI creative companion SaaS (Next.js 16, Supabase, FFmpeg, MediaPipe, Groq Whisper, TTS) featuring viral hook/script generation, YouTube-to-9:16 auto-clipping, synced captions, and Telegram bot automation.",
-          "Integrated ElevenLabs, Antigravity, Claude Code, OpenAI Codex, and Hermes Agent into daily media pipelines and rapid prototyping workflows.",
-          "Shipped cross-platform client builds (Web, Windows, Android) and custom portfolio CMS tooling tailored for rapid iteration."
-        ],
-        "id": [
-          "Membangun Malesan (malesan.my.id), aplikasi SaaS AI Creative Companion full-stack (Next.js 16, Supabase, FFmpeg, MediaPipe, Groq Whisper, TTS) untuk riset hook/naskah, auto-clipping YouTube ke 9:16, subtitle otomatis, dan integrasi Telegram bot.",
-          "Mengintegrasikan ElevenLabs, Antigravity, Claude Code, OpenAI Codex, dan Hermes Agent ke dalam pipeline media serta prototipe cepat.",
-          "Merilis build lintas platform (Web, Windows, Android) serta sistem CMS portofolio modular yang mudah dikembangkan."
+          "Membangun TikTok Hoki Jaya Motor (@hjm_hokijayamotor: 118,1K+ followers, 1,9 Jt views/tahun) & Instagram (@hokijaya_motor: 19,6K followers, 1,3 Jt views 90 hari) dari 0 melalui 285+ proyek editing CapCut & total 10 Jt+ views.",
+          "Memproduksi video iklan komersial produk SanDisk Phone Drive untuk distributor resmi EAONLINE Official (@eaonlineofficial, 30,8K+ tayangan) lengkap dengan teks aksesibilitas.",
+          "Merintis dan memproduksi sesi musik multi-kamera untuk Damay Musik Subang (227+ video) & Project DMP dari nol hingga monetisasi YouTube.",
+          "Mampu mengeksekusi proyek secara solo end-to-end maupun memimpin koordinasi jadwal produksi."
         ]
       }
     },
@@ -635,26 +641,55 @@
       "id": "exp-live-host",
       "visible": true,
       "period": {
-        "en": "Mar 2026 – May 2026",
-        "id": "Mar 2026 – Mei 2026"
+        "en": "Jan 2024 – Present",
+        "id": "Jan 2024 – Sekarang"
       },
       "role": {
-        "en": "Live Broadcast Producer & Host",
-        "id": "Live Broadcast Producer & Host"
+        "en": "Live Broadcast Host & Technical Operator",
+        "id": "Host Live Streaming & Operator Teknis"
       },
-      "organization": "Commercial Live Streaming",
+      "organization": "Commercial Live Streaming (TikTok LIVE Studio & OBS)",
       "type": {
-        "en": "Live Production / On-Camera",
-        "id": "Produksi Siaran Langsung"
+        "en": "Live Production & On-Camera Hosting",
+        "id": "Siaran Langsung & Live Selling"
       },
       "bullets": {
         "en": [
-          "Configured OBS Studio and TikTok Live Studio multi-scene layouts, audio routing, and lighting for stable commercial broadcasts.",
-          "Hosted live on-camera segments focused on real-time Q&A and product conversion."
+          "Delivered 31.7K live views, 553.6K likes, and 15h 40m verified broadcast duration over 60 days (Oct–Dec 2026) via TikTok LIVE Studio Analytics.",
+          "Operated multi-scene OBS & TikTok LIVE Studio setups (10,489 kbps upload, 0% frame drops, 392 active viewers/session) while hosting real-time product Q&A and conversion promos on camera."
         ],
         "id": [
-          "Mengatur multi-scene OBS Studio, TikTok Live Studio, audio routing, dan tata cahaya untuk siaran komersial yang stabil.",
-          "Membawakan sesi live on-camera dengan fokus interaksi real-time dan dorongan konversi penjualan."
+          "Mencatat 31,7K views siaran langsung, 553,6K likes, dan 15 jam 40 menit durasi live terverifikasi dalam 60 hari (Okt–Des 2026) di TikTok LIVE Center.",
+          "Mengendalikan teknis multi-scene OBS & TikTok LIVE Studio (10.489 kbps, 0% frame drops, 392 penonton/sesi) sambil tampil interaktif di kamera melayani tanya jawab & promo pembelian."
+        ]
+      }
+    },
+    {
+      "id": "exp-ai-builder",
+      "visible": true,
+      "period": {
+        "en": "2024 – Present",
+        "id": "2024 – Sekarang"
+      },
+      "role": {
+        "en": "Creativepreneur & AI Workflow Builder (NIB 0512260083592)",
+        "id": "Creativepreneur & AI Workflow Builder (NIB 0512260083592)"
+      },
+      "organization": "Malesan.my.id (OSS KBLI 73100 — Advertising)",
+      "type": {
+        "en": "Registered Micro Creative Agency & SaaS",
+        "id": "Usaha Periklanan Resmi & SaaS AI"
+      },
+      "bullets": {
+        "en": [
+          "Registered official Indonesian OSS Business ID (NIB 0512260083592, KBLI 73100 — Advertising Activities) supporting B2B client contracts and creative production workflows.",
+          "Built Malesan (malesan.my.id), a full-stack AI creative companion SaaS (Next.js 16, Supabase, FFmpeg, MediaPipe, Groq Whisper, TTS) featuring viral hook/script generation and 9:16 auto-clipping.",
+          "Integrated ElevenLabs, Antigravity, Claude Code, OpenAI Codex, and Hermes Agent into daily media pipelines and rapid prototyping workflows."
+        ],
+        "id": [
+          "Terdaftar resmi di OSS BKPM dengan NIB 0512260083592 (KBLI 73100 Aktivitas Periklanan) untuk mendukung kerja sama agensi & klien B2B.",
+          "Membangun Malesan (malesan.my.id), aplikasi SaaS AI Creative Companion full-stack (Next.js 16, Supabase, FFmpeg, MediaPipe, Groq Whisper, TTS) untuk riset hook/naskah & auto-clipping 9:16.",
+          "Mengintegrasikan ElevenLabs, Antigravity, Claude Code, OpenAI Codex, dan Hermes Agent ke dalam pipeline media serta prototipe web cepat."
         ]
       }
     },
@@ -841,14 +876,14 @@
     {
       "id": "tg-design",
       "title": {
-        "en": "Growth & Visual Design",
-        "id": "Pertumbuhan & Desain"
+        "en": "Growth, Certifications & Visual Design",
+        "id": "Pertumbuhan, Sertifikasi & Desain"
       },
       "items": [
-        "Adobe Lightroom",
-        "Canva",
-        "Short-Form Retention Hooks",
-        "YouTube Packaging & Growth"
+        "HubSpot Social Media & Content Certified",
+        "Canva Design School (2x Certified)",
+        "Adobe Lightroom & Canva",
+        "NIB OSS 0512260083592 (KBLI 73100)"
       ]
     }
   ],
@@ -875,7 +910,7 @@
         "id": "Bahasa Indonesia"
       },
       "level": {
-        "en": "Native / Bilingual Proficiency",
+        "en": "Native Proficiency",
         "id": "Bahasa Ibu (Aktif Penuh)"
       }
     },
@@ -885,8 +920,8 @@
         "id": "Bahasa Inggris"
       },
       "level": {
-        "en": "Professional Working Proficiency",
-        "id": "Bahasa Kerja Profesional"
+        "en": "EF SET 84/100 (C2 Reading/Listening • B2+ Working)",
+        "id": "EF SET 84/100 (C2 Pasif • B2+ Kerja Aktif)"
       }
     }
   ]

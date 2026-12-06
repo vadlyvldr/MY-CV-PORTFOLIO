@@ -79,73 +79,71 @@ export function AtsResumeView({ initialData }: AtsResumeViewProps) {
 
   const summaryText =
     locale === "en"
-      ? "Creative Producer with 5+ years of hands-on experience across short-form social video, YouTube channel launches, studio audio mixing, and AI workflow automation. Scaled TikTok @hjm_hokijayamotor from zero to 120K+ followers and 5M+ organic views, produced SanDisk (@eaonlineofficial) commercial reels, and built Malesan AI SaaS (malesan.my.id)."
-      : "Creative Producer berpengalaman 5+ tahun di produksi video short-form, rintisan channel YouTube termonetisasi, rekayasa audio studio, dan otomasi AI. Membangun TikTok @hjm_hokijayamotor dari nol ke 120K+ followers & 5 Juta+ views organik, memproduksi iklan SanDisk (@eaonlineofficial), serta merilis Malesan AI SaaS (malesan.my.id).";
+      ? "Creative Producer, Short-Form Video Editor & Live Broadcast Host with 5+ years of production experience across TikTok/Reels retention editing, TikTok LIVE Studio operations, YouTube channels, studio audio, and AI workflows. Scaled @hjm_hokijayamotor to 118.1K+ followers & 10M+ combined views (285+ CapCut edits; 31.7K Live views & 553.6K likes in 60d), produced SanDisk (@eaonlineofficial) commercial reels, and built Malesan (malesan.my.id • NIB 0512260083592 KBLI 73100)."
+      : "Creative Producer, Video Editor Short-Form & Host Live Streaming berpengalaman 5+ tahun di editing retensi TikTok/Reels, operasional TikTok LIVE Studio, produksi YouTube, audio studio, dan otomasi AI. Membesarkan @hjm_hokijayamotor hingga 118,1K+ followers & 10 Jt+ total views (285+ proyek CapCut; 31,7K views Live & 553,6K likes dalam 60 hari), memproduksi iklan SanDisk (@eaonlineofficial), serta merilis Malesan (malesan.my.id • NIB 0512260083592 KBLI 73100).";
 
   const curatedRoles =
     locale === "en"
       ? [
           {
-            title: "Creative Producer — Hoki Jaya Motor, SanDisk, Damay Musik & DMP",
-            period: "Jan 2024 – May 2026",
+            title: "Creative Producer & Video Editor — Hoki Jaya Motor, SanDisk & Damay Media",
+            period: "Jan 2024 – Present",
             bullets: [
-              "Grew @hjm_hokijayamotor TikTok & @hokijaya_motor Instagram from 0 to 120K+ followers and 5M+ organic views through retention-led short-form hooks and editing.",
-              "Produced commercial SanDisk Phone Drive TikTok reel (@eaonlineofficial); launched and scaled @DamayMusikSubang and @ProjectDmp music channels to full YouTube monetization.",
+              "Grew @hjm_hokijayamotor TikTok (118.1K+ followers, 1.9M annual Studio views) & @hokijaya_motor IG (19.6K followers, 1.3M 90d views) from 0 via 285+ CapCut edits & 10M+ combined reel views.",
+              "Produced commercial SanDisk Phone Drive TikTok reel (@eaonlineofficial, 30.8K+ plays); launched @DamayMusikSubang (227+ videos) & @ProjectDmp to full YouTube monetization.",
             ],
           },
           {
-            title: "AI SaaS & Workflow Builder — Malesan (malesan.my.id)",
-            period: "2025 – Present",
+            title: "Live Broadcast Host & Operator — TikTok LIVE Studio & Nusantara ARK",
+            period: "Jan 2024 – Present",
             bullets: [
-              "Built full-stack Next.js 16 & Supabase creator app (Web, Desktop, Android) automating viral hooks, FFmpeg/MediaPipe 9:16 clipping, Groq Whisper captions & Telegram workflows.",
-              "Integrated ElevenLabs voice prototyping and agentic tools (Antigravity, Claude Code, Codex, Hermes Agent) into daily content production pipelines.",
+              "Achieved 31.7K live views, 553.6K likes & 15h 40m airtime in 60 days (Oct–Dec 2026) operating multi-scene TikTok LIVE Studio/OBS (10,489 kbps, 0% frame drops) & live product Q&A.",
             ],
           },
           {
-            title: "Live Broadcast Host & Community Admin — Live Commerce & Nusantara ARK",
-            period: "2026 – Present",
+            title: "Creativepreneur & AI SaaS Builder — Malesan (NIB 0512260083592)",
+            period: "2024 – Present",
             bullets: [
-              "Directed multi-scene OBS & TikTok Live Studio commercial broadcasts and hosted real-time product conversion streams; led retention campaigns and daily operations for Nusantara ARK.",
+              "Registered OSS Business ID NIB 0512260083592 (KBLI 73100 Advertising) and built full-stack Next.js 16 + Supabase app (malesan.my.id) automating viral hooks, FFmpeg/MediaPipe 9:16 clipping & Groq Whisper captions.",
             ],
           },
           {
             title: "Cafe Manager & Earlier Studio Production — D'Kopian Cafe & Studio",
             period: "2021 – 2023",
             bullets: [
-              "Directed daily hospitality operations, staff scheduling, supplier inventory & cash flow as Cafe Manager at D'Kopian Cafe (2022).",
+              "Directed daily hospitality operations, staff scheduling, supplier inventory & cash flow as Cafe Manager at D'Kopian Cafe (2022) and served as Official Crew at Reunion Fest Kalijati.",
               "Edited commercial videos in Premiere Pro & CapCut (2022–2023), engineered Studio One DAW multi-track audio (2021–2022), and shot wedding photography (2021).",
             ],
           },
         ]
       : [
           {
-            title: "Creative Producer — Hoki Jaya Motor, SanDisk, Damay Musik & DMP",
-            period: "Jan 2024 – Mei 2026",
+            title: "Creative Producer & Video Editor — Hoki Jaya Motor, SanDisk & Damay Media",
+            period: "Jan 2024 – Sekarang",
             bullets: [
-              "Membesarkan TikTok @hjm_hokijayamotor & IG @hokijaya_motor dari 0 hingga 120K+ followers dan 5 Juta+ views organik melalui riset hook dan editing retensi.",
-              "Memproduksi iklan SanDisk Phone Drive di @eaonlineofficial; merintis & mengarahkan produksi multi-kamera @DamayMusikSubang dan @ProjectDmp hingga monetisasi YouTube.",
+              "Membesarkan TikTok @hjm_hokijayamotor (118,1K+ followers, 1,9 Jt views/thn) & IG @hokijaya_motor (19,6K followers, 1,3 Jt views 90h) dari 0 lewat 285+ proyek CapCut & 10 Jt+ total views.",
+              "Memproduksi iklan SanDisk Phone Drive (@eaonlineofficial, 30,8K+ tayangan); merintis @DamayMusikSubang (227+ video) & @ProjectDmp hingga monetisasi YouTube.",
             ],
           },
           {
-            title: "AI SaaS & Workflow Builder — Malesan (malesan.my.id)",
-            period: "2025 – Sekarang",
+            title: "Host Live Streaming & Operator Teknis — TikTok LIVE Studio & Nusantara ARK",
+            period: "Jan 2024 – Sekarang",
             bullets: [
-              "Membangun platform kreator Next.js 16 & Supabase (Web, Desktop, Android) untuk riset hook, auto-clipping 9:16 FFmpeg/MediaPipe, subtitle Groq Whisper & bot Telegram.",
-              "Mengintegrasikan ElevenLabs voiceover dan coding agent (Antigravity, Claude Code, Codex, Hermes Agent) ke alur kerja produksi kreatif harian.",
+              "Meraih 31,7K views Live, 553,6K likes & 15 jam 40 menit durasi siaran dalam 60 hari (Okt–Des 2026) memakai TikTok LIVE Studio/OBS (10.489 kbps, 0% frame drops) sekaligus memandu promo produk.",
             ],
           },
           {
-            title: "Live Broadcast Host & Community Admin — Siaran Live & Nusantara ARK",
-            period: "2026 – Sekarang",
+            title: "Creativepreneur & AI Workflow Builder — Malesan (NIB 0512260083592)",
+            period: "2024 – Sekarang",
             bullets: [
-              "Mengatur multi-scene OBS & TikTok Live Studio untuk siaran penjualan live serta mengelola kampanye promosi dan operasional harian komunitas Nusantara ARK.",
+              "Memiliki legalitas usaha OSS NIB 0512260083592 (KBLI 73100 Periklanan) dan membangun platform Next.js 16 + Supabase (malesan.my.id) untuk riset hook, auto-clipping 9:16 FFmpeg/MediaPipe & takarir Groq Whisper.",
             ],
           },
           {
             title: "Cafe Manager & Riwayat Produksi Awal — D'Kopian Cafe & Studio",
             period: "2021 – 2023",
             bullets: [
-              "Memimpin operasional harian, jadwal staf, inventaris & arus kas sebagai Manajer Kafe D'Kopian Cafe (2022).",
+              "Memimpin operasional harian, jadwal staf, stok & arus kas sebagai Manajer D'Kopian Cafe (2022) serta bertugas sebagai Official Crew Reunion Fest Kalijati.",
               "Menangani editing video komersial (2022–2023), rekayasa audio Studio One DAW (2021–2022), dan fotografi wedding tradisional (2021).",
             ],
           },
@@ -352,7 +350,7 @@ export function AtsResumeView({ initialData }: AtsResumeViewProps) {
                     </p>
                   )}
                   <p className="text-[11.2px] sm:text-[10.4px] print:text-[9.3px] text-[#333333] pt-0.5 leading-snug">
-                    TikTok @hjm_hokijayamotor • SanDisk @eaonlineofficial • YT @DamayMusikSubang • @ProjectDmp
+                    NIB 0512260083592 (KBLI 73100) • TikTok @hjm_hokijayamotor • IG @hokijaya_motor • YT @DamayMusikSubang
                   </p>
                 </div>
               </div>

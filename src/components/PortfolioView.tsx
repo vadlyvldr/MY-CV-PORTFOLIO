@@ -73,10 +73,10 @@ const UI_COPY = {
     toolsTitleItalic: "AI Stack",
     langTitle: "Languages &",
     langTitleItalic: "Availability",
-    contactTitle: "Open for creative roles,",
-    contactTitleItalic: "remote & EU teams",
+    contactTitle: "Open for WFH freelance,",
+    contactTitleItalic: "live streaming & video teams",
     contactDesc:
-      "Ready to contribute across short-form video growth, YouTube production, studio audio mixing, and AI-accelerated content operations.",
+      "Ready to contribute remotely or hybrid across short-form retention editing, TikTok LIVE Studio hosting & operations, YouTube production, and AI-accelerated content workflows (Registered NIB 0512260083592 • KBLI 73100).",
     linkedin: "LinkedIn",
     atsAction: "Open Printable ATS CV",
     adminLink: "Manage via Admin",
@@ -114,10 +114,10 @@ const UI_COPY = {
     toolsTitleItalic: "Ekosistem AI",
     langTitle: "Bahasa &",
     langTitleItalic: "Ketersediaan",
-    contactTitle: "Terbuka untuk peran kreatif,",
-    contactTitleItalic: "tim remote & Eropa",
+    contactTitle: "Siap kolaborasi freelance,",
+    contactTitleItalic: "WFH live & tim kreatif",
     contactDesc:
-      "Siap berkontribusi di pertumbuhan konten video pendek, produksi YouTube, mixing audio studio, dan alur kerja konten berbasis AI.",
+      "Siap kerja WFH/remote atau proyek klien untuk short-form video editing, host & operator TikTok LIVE Studio, produksi YouTube, hingga alur kerja AI (usaha resmi NIB 0512260083592 • KBLI 73100).",
     linkedin: "LinkedIn",
     atsAction: "Buka CV Cetak (PDF)",
     adminLink: "Kelola via Admin",
@@ -940,9 +940,25 @@ export function PortfolioView({ initialData }: PortfolioViewProps) {
                   ))}
                   <div className="py-3.5 flex items-center justify-between gap-4 text-sm">
                     <span className="font-semibold text-[var(--text-primary)]">
+                      {locale === "en" ? "Certifications" : "Sertifikasi"}
+                    </span>
+                    <span className="text-[var(--text-secondary)] text-right">
+                      EF SET 84/100 (C2) • 2x HubSpot • 2x Canva
+                    </span>
+                  </div>
+                  <div className="py-3.5 flex items-center justify-between gap-4 text-sm">
+                    <span className="font-semibold text-[var(--text-primary)]">
+                      {locale === "en" ? "Business Legality" : "Legalitas Usaha"}
+                    </span>
+                    <span className="text-[var(--text-secondary)] text-right">
+                      NIB OSS 0512260083592 (KBLI 73100)
+                    </span>
+                  </div>
+                  <div className="py-3.5 flex items-center justify-between gap-4 text-sm">
+                    <span className="font-semibold text-[var(--text-primary)]">
                       {locale === "en" ? "Working Overlap" : "Zona Waktu Kerja"}
                     </span>
-                    <span className="text-[var(--text-secondary)]">
+                    <span className="text-[var(--text-secondary)] text-right">
                       UTC+7 • {pickText(data.profile.targetLocation, locale)}
                     </span>
                   </div>
