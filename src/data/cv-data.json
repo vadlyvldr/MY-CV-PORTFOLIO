@@ -694,33 +694,6 @@
       }
     },
     {
-      "id": "exp-game-admin",
-      "visible": false,
-      "period": {
-        "en": "Apr 2026 – Present",
-        "id": "Apr 2026 – Sekarang"
-      },
-      "role": {
-        "en": "Community & Operations Administrator",
-        "id": "Administrator Komunitas & Operasional Server"
-      },
-      "organization": "Nusantara ARK Community",
-      "type": {
-        "en": "Digital Community Ops (Part-Time)",
-        "id": "Operasional Komunitas (Paruh Waktu)"
-      },
-      "bullets": {
-        "en": [
-          "Planned promotional campaigns and community retention events to grow active player engagement.",
-          "Monitored server uptime, resolved member escalations, and maintained fair community operations."
-        ],
-        "id": [
-          "Menjalankan kampanye promosi serta merancang event komunitas untuk menjaga keterlibatan pemain aktif.",
-          "Memantau stabilitas server dan menangani dukungan anggota komunitas secara responsif."
-        ]
-      }
-    },
-    {
       "id": "exp-video-editor",
       "visible": true,
       "period": {

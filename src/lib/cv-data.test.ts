@@ -16,6 +16,10 @@ describe("cv-data integrity & helpers", () => {
     expect(data.caseStudies.filter((c) => c.category === "youtube" && c.visible).length).toBeGreaterThanOrEqual(3);
     expect(JSON.stringify(data).toLowerCase()).not.toContain("paket c");
     expect(JSON.stringify(data).toLowerCase()).not.toContain("c2 pasif");
+    expect(JSON.stringify(data).toLowerCase()).not.toContain("nusantara ark");
+    expect(JSON.stringify(data).toLowerCase()).not.toContain("ferox");
+    expect(JSON.stringify(data).toLowerCase()).not.toContain("pak erick");
+    expect(JSON.stringify(data).toLowerCase()).not.toContain("lnirie");
     expect(JSON.stringify(data)).toContain("Universitas Multimedia Nusantara");
     expect(JSON.stringify(data)).toContain("S1 Ilmu Komunikasi");
     expect(JSON.stringify(data)).toContain("https://www.linkedin.com/in/muhammad-ryan-fadliansyah-61132b452/");
