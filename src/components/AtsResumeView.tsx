@@ -79,72 +79,70 @@ export function AtsResumeView({ initialData }: AtsResumeViewProps) {
 
   const summaryText =
     locale === "en"
-      ? "Creative Producer, Short-Form Video Editor & Live Broadcast Host with 5+ years of production experience across TikTok/Reels retention editing, TikTok LIVE Studio operations, YouTube channels, studio audio, and AI workflows. Scaled @hjm_hokijayamotor to 118.1K+ followers & 10M+ combined views (285+ CapCut edits; 31.7K Live views & 553.6K likes in 60d), produced SanDisk (@eaonlineofficial) commercial reels, and built Malesan (malesan.my.id • NIB 0512260083592 KBLI 73100)."
-      : "Creative Producer, Video Editor Short-Form & Host Live Streaming berpengalaman 5+ tahun di editing retensi TikTok/Reels, operasional TikTok LIVE Studio, produksi YouTube, audio studio, dan otomasi AI. Membesarkan @hjm_hokijayamotor hingga 118,1K+ followers & 10 Jt+ total views (285+ proyek CapCut; 31,7K views Live & 553,6K likes dalam 60 hari), memproduksi iklan SanDisk (@eaonlineofficial), serta merilis Malesan (malesan.my.id • NIB 0512260083592 KBLI 73100).";
+      ? "Videographer, Video Editor & Live Stream Host with 5+ years of end-to-end production experience across TikTok, Instagram Reels, and YouTube. Handle shooting, fast editing in Adobe Premiere Pro & CapCut, color grading, studio audio mixing, and live commerce broadcasts. Scaled @hjm_hokijayamotor to 118.1K+ followers & 10M+ views (285+ CapCut edits; 31.7K Live views & 553.6K likes in 60d), produced SanDisk (@eaonlineofficial) retail ads, and built Malesan (malesan.my.id • NIB 0512260083592 KBLI 73100). Available for Full-time Jabodetabek (On-site / Hybrid), Freelance & Remote."
+      : "Videographer, Video Editor & Host Live Streaming berpengalaman 5+ tahun menangani produksi konten TikTok, Instagram Reels, dan YouTube secara menyeluruh: syuting, editing cepat di Adobe Premiere Pro & CapCut, koreksi warna/audio, hingga siaran langsung. Membesarkan @hjm_hokijayamotor ke 118,1K+ followers & 10 Jt+ views (285+ proyek CapCut; 31,7K views Live & 553,6K likes dalam 60 hari), memproduksi iklan SanDisk (@eaonlineofficial), serta membangun Malesan (malesan.my.id • NIB 0512260083592 KBLI 73100). Siap kerja Full-time Jabodetabek (On-site / Hybrid), Freelance & Remote.";
 
   const curatedRoles =
     locale === "en"
       ? [
           {
-            title: "Creative Producer & Video Editor — Hoki Jaya Motor, SanDisk & Damay Media",
+            title: "Videographer, Video Editor & Live Host — Hoki Jaya Motor & Brand Campaigns (SanDisk)",
             period: "Jan 2024 – Present",
             bullets: [
-              "Grew @hjm_hokijayamotor TikTok (118.1K+ followers, 1.9M annual Studio views) & @hokijaya_motor IG (19.6K followers, 1.3M 90d views) from 0 via 285+ CapCut edits & 10M+ combined reel views.",
-              "Produced commercial SanDisk Phone Drive TikTok reel (@eaonlineofficial, 30.8K+ plays); launched @DamayMusikSubang (227+ videos) & @ProjectDmp to full YouTube monetization.",
+              "Grew @hjm_hokijayamotor TikTok (118.1K+ followers, 1.9M annual Studio views) & @hokijaya_motor IG (19.6K followers, 1.3M 90d views, 4.2M peak Reels) from 0 via Adobe Premiere Pro & 285+ CapCut edits.",
+              "Produced commercial SanDisk Phone Drive & Portable SSD reels (@eaonlineofficial, 30.8K+ plays) and operated TikTok LIVE Studio/OBS broadcasts (31.7K live views, 553.6K likes, 15h 40m airtime in 60d, 0% drops).",
             ],
           },
           {
-            title: "Live Broadcast Host & Operator — TikTok LIVE Studio & Nusantara ARK",
+            title: "Founder & Creative Workflow Developer — Malesan Creative Studio (NIB 0512260083592)",
             period: "Jan 2024 – Present",
             bullets: [
-              "Achieved 31.7K live views, 553.6K likes & 15h 40m airtime in 60 days (Oct–Dec 2026) operating multi-scene TikTok LIVE Studio/OBS (10,489 kbps, 0% frame drops) & live product Q&A.",
+              "Registered OSS Business ID NIB 0512260083592 (KBLI 73100 Advertising) and built malesan.my.id integrating FFmpeg 9:16 auto-reframe & Whisper auto-captions for high-volume multi-brand deadlines.",
             ],
           },
           {
-            title: "Creativepreneur & AI SaaS Builder — Malesan (NIB 0512260083592)",
-            period: "2024 – Present",
+            title: "Videographer, Video Editor & Podcast Host — Damay Media Production",
+            period: "Jan 2022 – Dec 2023",
             bullets: [
-              "Registered OSS Business ID NIB 0512260083592 (KBLI 73100 Advertising) and built full-stack Next.js 16 + Supabase app (malesan.my.id) automating viral hooks, FFmpeg/MediaPipe 9:16 clipping & Groq Whisper captions.",
+              "Directed multi-cam music shoots, Premiere Pro color grading & 18+ thumbnails for @DamayMusikSubang (2,580+ subs, 227 videos) & @ProjectDmp through monetization; hosted & edited 17 podcast episodes (@damayentertainment1568, Ep #9 at 24.6K views).",
             ],
           },
           {
-            title: "Cafe Manager & Earlier Studio Production — D'Kopian Cafe & Studio",
-            period: "2021 – 2023",
+            title: "Live Music & Audio Coordinator, Event Photographer — D'Kopian Cafe & Event Crew",
+            period: "Jan 2021 – Dec 2023",
             bullets: [
-              "Directed daily hospitality operations, staff scheduling, supplier inventory & cash flow as Cafe Manager at D'Kopian Cafe (2022) and served as Official Crew at Reunion Fest Kalijati.",
-              "Edited commercial videos in Premiere Pro & CapCut (2022–2023), engineered Studio One DAW multi-track audio (2021–2022), and shot wedding photography (2021).",
+              "Coordinated weekly live acoustic sessions, Studio One DAW multi-track audio recording & daily operations at D'Kopian (Feb 2022 – Dec 2023), commercial photography, and Official Production Crew at Reunion Fest Kalijati.",
             ],
           },
         ]
       : [
           {
-            title: "Creative Producer & Video Editor — Hoki Jaya Motor, SanDisk & Damay Media",
+            title: "Videographer, Video Editor & Host Live — Hoki Jaya Motor & Kampanye Brand (SanDisk)",
             period: "Jan 2024 – Sekarang",
             bullets: [
-              "Membesarkan TikTok @hjm_hokijayamotor (118,1K+ followers, 1,9 Jt views/thn) & IG @hokijaya_motor (19,6K followers, 1,3 Jt views 90h) dari 0 lewat 285+ proyek CapCut & 10 Jt+ total views.",
-              "Memproduksi iklan SanDisk Phone Drive (@eaonlineofficial, 30,8K+ tayangan); merintis @DamayMusikSubang (227+ video) & @ProjectDmp hingga monetisasi YouTube.",
+              "Membesarkan TikTok @hjm_hokijayamotor (118,1K+ followers, 1,9 Jt views/thn) & IG @hokijaya_motor (19,6K followers, Reels puncak 4,2 Jt) dari 0 via Adobe Premiere Pro & 285+ proyek CapCut.",
+              "Memproduksi video iklan retail SanDisk (@eaonlineofficial, 30,8K+ views) serta mengoperasikan siaran TikTok LIVE Studio/OBS (31,7K views Live, 553,6K likes, 15j 40m siaran/60h, 0% frame drops).",
             ],
           },
           {
-            title: "Host Live Streaming & Operator Teknis — TikTok LIVE Studio & Nusantara ARK",
+            title: "Founder & Pengembang Alur Kerja Video AI — Malesan Creative Studio (NIB 0512260083592)",
             period: "Jan 2024 – Sekarang",
             bullets: [
-              "Meraih 31,7K views Live, 553,6K likes & 15 jam 40 menit durasi siaran dalam 60 hari (Okt–Des 2026) memakai TikTok LIVE Studio/OBS (10.489 kbps, 0% frame drops) sekaligus memandu promo produk.",
+              "Memiliki legalitas usaha OSS NIB 0512260083592 (KBLI 73100 Periklanan) dan membangun malesan.my.id dengan auto-reframe 9:16 FFmpeg & auto-caption Whisper untuk mempercepat produksi multi-brand.",
             ],
           },
           {
-            title: "Creativepreneur & AI Workflow Builder — Malesan (NIB 0512260083592)",
-            period: "2024 – Sekarang",
+            title: "Videographer, Video Editor & Host Podcast — Damay Media Production",
+            period: "Jan 2022 – Des 2023",
             bullets: [
-              "Memiliki legalitas usaha OSS NIB 0512260083592 (KBLI 73100 Periklanan) dan membangun platform Next.js 16 + Supabase (malesan.my.id) untuk riset hook, auto-clipping 9:16 FFmpeg/MediaPipe & takarir Groq Whisper.",
+              "Menangani syuting multi-kamera, color grading Premiere Pro & 18+ thumbnail YouTube untuk @DamayMusikSubang (2.580+ subs, 227 video) & @ProjectDmp hingga monetisasi; memandu & mengedit 17 episode podcast (@damayentertainment1568).",
             ],
           },
           {
-            title: "Cafe Manager & Riwayat Produksi Awal — D'Kopian Cafe & Studio",
-            period: "2021 – 2023",
+            title: "Koordinator Live Music, Teknisi Audio & Fotografer — D'Kopian Cafe & Event Crew",
+            period: "Jan 2021 – Des 2023",
             bullets: [
-              "Memimpin operasional harian, jadwal staf, stok & arus kas sebagai Manajer D'Kopian Cafe (2022) serta bertugas sebagai Official Crew Reunion Fest Kalijati.",
-              "Menangani editing video komersial (2022–2023), rekayasa audio Studio One DAW (2021–2022), dan fotografi wedding tradisional (2021).",
+              "Mengelola live musik akustik mingguan, rekaman audio multi-track Studio One DAW & operasional D'Kopian (Feb 2022 – Des 2023), foto komersial, serta Official Crew Reunion Fest Kalijati.",
             ],
           },
         ];

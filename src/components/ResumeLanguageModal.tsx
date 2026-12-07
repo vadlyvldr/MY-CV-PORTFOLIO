@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
-import { Eye, FileText, Printer, X } from "lucide-react";
+import { Download, Eye, FileText, X } from "lucide-react";
 import { Locale } from "@/types/cv";
 
 interface ResumeLanguageModalProps {
@@ -18,7 +18,6 @@ export function ResumeLanguageModal({
   open,
   locale,
   onClose,
-  onPrintLanguage,
   onPreviewLanguage,
 }: ResumeLanguageModalProps) {
   useEffect(() => {
@@ -96,21 +95,22 @@ export function ResumeLanguageModal({
             </div>
 
             <div className="space-y-2">
-              <button
-                type="button"
-                onClick={() => onPrintLanguage("en")}
+              <a
+                href="/downloads/CV_Muhammad_Ryan_Fadliansyah_EN.pdf"
+                download="CV_Muhammad_Ryan_Fadliansyah_EN.pdf"
+                onClick={onClose}
                 className="w-full inline-flex items-center justify-center gap-2 h-11 px-3.5 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-ink)] text-xs font-semibold cursor-pointer transition"
               >
-                <Printer className="w-4 h-4" />
-                <span>{isId ? "Cetak PDF (Inggris)" : "Print / Save PDF (EN)"}</span>
-              </button>
+                <Download className="w-4 h-4" />
+                <span>{isId ? "Unduh CV PDF (Inggris)" : "Download CV PDF (EN)"}</span>
+              </a>
               <button
                 type="button"
                 onClick={() => onPreviewLanguage("en")}
                 className="w-full inline-flex items-center justify-center gap-2 h-11 px-3.5 rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] hover:border-[var(--text-muted)] text-[var(--text-primary)] text-xs font-semibold cursor-pointer transition"
               >
                 <Eye className="w-4 h-4" />
-                <span>{isId ? "Lihat Preview" : "Preview Resume"}</span>
+                <span>{isId ? "Lihat CV Web" : "View Web Resume"}</span>
               </button>
             </div>
           </div>
@@ -132,30 +132,44 @@ export function ResumeLanguageModal({
             </div>
 
             <div className="space-y-2">
-              <button
-                type="button"
-                onClick={() => onPrintLanguage("id")}
+              <a
+                href="/downloads/CV_Muhammad_Ryan_Fadliansyah.pdf"
+                download="CV_Muhammad_Ryan_Fadliansyah.pdf"
+                onClick={onClose}
                 className="w-full inline-flex items-center justify-center gap-2 h-11 px-3.5 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-ink)] text-xs font-semibold cursor-pointer transition"
               >
-                <Printer className="w-4 h-4" />
-                <span>{isId ? "Cetak PDF (Indonesia)" : "Print / Save PDF (ID)"}</span>
-              </button>
+                <Download className="w-4 h-4" />
+                <span>{isId ? "Unduh CV PDF (Indonesia)" : "Download CV PDF (ID)"}</span>
+              </a>
               <button
                 type="button"
                 onClick={() => onPreviewLanguage("id")}
                 className="w-full inline-flex items-center justify-center gap-2 h-11 px-3.5 rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] hover:border-[var(--text-muted)] text-[var(--text-primary)] text-xs font-semibold cursor-pointer transition"
               >
                 <Eye className="w-4 h-4" />
-                <span>{isId ? "Lihat Preview" : "Preview Resume"}</span>
+                <span>{isId ? "Lihat CV Web" : "View Web Resume"}</span>
               </button>
             </div>
           </div>
         </div>
 
-        <div className="px-5 py-3 border-t border-[var(--border-color)] bg-[var(--bg-page)] text-[11px] text-[var(--text-muted)] text-center">
-          {isId
-            ? "1 Halaman A4 • Putih Bersih • Otomatis Buka Dialog Simpan PDF"
-            : "1-Page A4 • Clean Print Contrast • Instant Save-to-PDF Ready"}
+        <div className="px-5 py-3 border-t border-[var(--border-color)] bg-[var(--bg-page)] flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] text-[var(--text-muted)]">
+          <span>{isId ? "Unduh Portofolio PDF (3 Hal):" : "Visual Portfolio PDF (3 Pages):"}</span>
+          <a
+            href="/downloads/Portofolio_Muhammad_Ryan_Fadliansyah_EN.pdf"
+            download="Portofolio_Muhammad_Ryan_Fadliansyah_EN.pdf"
+            className="font-semibold text-[var(--accent)] hover:underline"
+          >
+            English PDF
+          </a>
+          <span>•</span>
+          <a
+            href="/downloads/Portofolio_Muhammad_Ryan_Fadliansyah.pdf"
+            download="Portofolio_Muhammad_Ryan_Fadliansyah.pdf"
+            className="font-semibold text-[var(--accent)] hover:underline"
+          >
+            Indonesia PDF
+          </a>
         </div>
       </div>
     </div>,

@@ -1,34 +1,34 @@
 {
-  "version": "2.3.0",
-  "updatedAt": "2026-12-06",
+  "version": "2.4.0",
+  "updatedAt": "2026-12-07",
   "profile": {
     "fullName": "Muhammad Ryan Fadliansyah",
     "nickname": "Fadli",
     "headline": {
-      "en": "Creative Producer, Video Editor & Live Broadcast Host",
-      "id": "Creative Producer, Video Editor & Host Live Streaming"
+      "en": "Videographer, Video Editor & Live Stream Host",
+      "id": "Videographer, Video Editor & Host Live Streaming"
     },
     "availabilityBadge": {
-      "en": "Open for Freelance, WFH / Remote & Creative Roles (NIB KBLI 73100)",
-      "id": "Tersedia untuk Freelance, WFH / Remote & Tim Kreatif (NIB KBLI 73100)"
+      "en": "Open for Full-Time (Jabodetabek On-site / Hybrid), Freelance & Remote (NIB KBLI 73100)",
+      "id": "Siap Full-Time (On-site / Hybrid Jabodetabek), Freelance & Remote (NIB KBLI 73100)"
     },
     "location": {
-      "en": "Jakarta Timur / Subang, Indonesia",
-      "id": "Jakarta Timur / Subang, Indonesia"
+      "en": "Jakarta & Tangerang Ready (Subang, ID)",
+      "id": "Siap Kerja Jakarta & Tangerang (Subang, ID)"
     },
     "bio": {
-      "en": "Creative Producer & Video Editor with 5+ years of hands-on short-form retention editing, TikTok LIVE Studio broadcasting, multi-cam studio audio-video, and AI production workflows. Scaled Hoki Jaya Motor from zero to 118.1K+ TikTok followers, 19.6K Instagram followers, and 10M+ combined views (285+ CapCut edits; 31.7K Live views & 553.6K likes in 60 days), produced SanDisk (@eaonlineofficial) commercial reels, launched monetized YouTube music channels, and built Malesan (malesan.my.id) under verified business NIB 0512260083592 (KBLI 73100).",
-      "id": "Creative Producer & Video Editor dengan 5+ tahun pengalaman editing retensi short-form, siaran langsung TikTok LIVE Studio, produksi audio-video multi-kamera, dan alur kerja AI. Membesarkan Hoki Jaya Motor dari nol hingga 118,1K+ followers TikTok, 19,6K followers IG, dan 10 Juta+ total views (285+ proyek CapCut; 31,7K views Live & 553,6K likes dalam 60 hari), memproduksi iklan SanDisk (@eaonlineofficial), merintis channel musik YouTube termonetisasi, serta membangun Malesan (malesan.my.id) berlegalitas NIB 0512260083592 (KBLI 73100)."
+      "en": "Videographer, Video Editor & On-Camera Live Host with 5+ years of hands-on production across TikTok, Instagram Reels, and YouTube. Handle concepting, shooting, fast editing in Adobe Premiere Pro and CapCut, color correction, studio audio mixing, and live commerce broadcasts. Scaled Hoki Jaya Motor from zero to 118.1K+ TikTok followers, 19.6K IG followers, and 10M+ combined views (285+ CapCut edits; 31.7K Live views & 553.6K likes in 60 days), produced SanDisk (@eaonlineofficial) retail ads, launched monetized YouTube music channels, and built Malesan (malesan.my.id) under NIB 0512260083592 (KBLI 73100).",
+      "id": "Videographer, Video Editor & Host Live Streaming dengan 5+ tahun pengalaman produksi konten TikTok, Instagram Reels, dan YouTube secara menyeluruh. Membesarkan Hoki Jaya Motor dari nol hingga 118,1K+ followers TikTok, 19,6K followers IG, dan 10 Juta+ total views (285+ proyek CapCut; 31,7K views Live & 553,6K likes dalam 60 hari), memproduksi iklan SanDisk (@eaonlineofficial), merintis channel musik YouTube termonetisasi, serta membangun Malesan (malesan.my.id) berlegalitas NIB 0512260083592 (KBLI 73100)."
     },
     "targetLocation": {
-      "en": "WFH / Remote Worldwide (UTC+7 Jakarta)",
-      "id": "WFH / Remote Global & Jakarta (UTC+7)"
+      "en": "Full-Time Jabodetabek (On-site / Hybrid), Freelance & Remote (UTC+7)",
+      "id": "Full-Time Jabodetabek (On-site / Hybrid), Freelance & Remote"
     },
     "avatarUrl": "/images/profile-main.png",
     "email": "vadlyvldr@gmail.com",
     "whatsappUrl": "https://wa.me/6281320014968",
     "whatsappDisplay": "+62 813-2001-4968",
-    "linkedinUrl": "",
+    "linkedinUrl": "https://www.linkedin.com/in/muhammad-ryan-fadliansyah-61132b452/",
     "websiteUrl": "https://www.vadlycv.my.id"
   },
   "sections": {
@@ -614,8 +614,8 @@
         "id": "Jan 2024 – Sekarang"
       },
       "role": {
-        "en": "Creative Producer & Short-Form Video Editor",
-        "id": "Creative Producer & Video Editor Short-Form"
+        "en": "Videographer, Video Editor & Content Creator",
+        "id": "Videographer, Video Editor & Content Creator"
       },
       "organization": "Hoki Jaya Motor, SanDisk (@eaonlineofficial) & Damay Media",
       "type": {
@@ -695,7 +695,7 @@
     },
     {
       "id": "exp-game-admin",
-      "visible": true,
+      "visible": false,
       "period": {
         "en": "Apr 2026 – Present",
         "id": "Apr 2026 – Sekarang"
@@ -889,17 +889,17 @@
   ],
   "education": [
     {
-      "id": "edu-sman1-cipeundeuy",
+      "id": "edu-umn-comm",
       "visible": true,
-      "period": "",
+      "period": "Jan 2025 – Jan 2028",
       "program": {
-        "en": "Senior High School — Science Track (IPA)",
-        "id": "SMA — Jurusan IPA"
+        "en": "B.A. in Communication Science (Flexible Distance Track / PJJ)",
+        "id": "S1 Ilmu Komunikasi (Program Pembelajaran Jarak Jauh / PJJ)"
       },
-      "institution": "SMAN 1 Cipeundeuy",
+      "institution": "Universitas Multimedia Nusantara (UMN)",
       "status": {
-        "en": "",
-        "id": ""
+        "en": "100% available for full-time on-site, hybrid, or shift schedules",
+        "id": "Jadwal fleksibel, 100% siap jam kerja penuh waktu & shift"
       }
     }
   ],
@@ -920,8 +920,8 @@
         "id": "Bahasa Inggris"
       },
       "level": {
-        "en": "EF SET 84/100 (C2 Reading/Listening • B2+ Working)",
-        "id": "EF SET 84/100 (C2 Pasif • B2+ Kerja Aktif)"
+        "en": "EF SET 84/100 (C2 Proficient • Active Speaking B2)",
+        "id": "EF SET 84/100 (C2 Proficient • Aktif Kerja B2)"
       }
     }
   ]
