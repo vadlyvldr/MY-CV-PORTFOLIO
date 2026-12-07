@@ -17,6 +17,7 @@ describe("cv-data integrity & helpers", () => {
     expect(JSON.stringify(data).toLowerCase()).not.toContain("paket c");
     expect(JSON.stringify(data).toLowerCase()).not.toContain("c2 pasif");
     expect(JSON.stringify(data).toLowerCase()).not.toContain("nusantara ark");
+    expect(JSON.stringify(data).toLowerCase()).not.toContain("tangerang");
     expect(JSON.stringify(data).toLowerCase()).not.toContain("ferox");
     expect(JSON.stringify(data).toLowerCase()).not.toContain("pak erick");
     expect(JSON.stringify(data).toLowerCase()).not.toContain("lnirie");
