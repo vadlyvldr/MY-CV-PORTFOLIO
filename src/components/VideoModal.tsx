@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import { ExternalLink, X } from "lucide-react";
 
 export interface VideoPreviewPayload {
-  platform: "youtube" | "tiktok";
+  platform: "youtube" | "tiktok" | "gdrive";
   id: string;
   title: string;
   sourceUrl?: string;
@@ -35,15 +35,23 @@ export function VideoModal({ video, onClose }: VideoModalProps) {
   if (!video || typeof document === "undefined") return null;
 
   const isTikTok = video.platform === "tiktok";
+  const isGDrive = video.platform === "gdrive";
+  const isVertical = isTikTok || isGDrive;
   const externalHref =
     video.sourceUrl ||
     (isTikTok
       ? `https://www.tiktok.com/video/${video.id}`
-      : `https://www.youtube.com/watch?v=${video.id}`);
+      : isGDrive
+        ? `https://drive.google.com/file/d/${video.id}/view?usp=sharing`
+        : `https://www.youtube.com/watch?v=${video.id}`);
 
   const embedSrc = isTikTok
     ? `https://www.tiktok.com/player/v1/${video.id}?autoplay=1&music_info=1&description=1`
-    : `https://www.youtube.com/embed/${video.id}?autoplay=1&rel=0`;
+    : isGDrive
+      ? `https://drive.google.com/file/d/${video.id}/preview`
+      : `https://www.youtube.com/embed/${video.id}?autoplay=1&rel=0`;
+
+  const platformLabel = isTikTok ? "TikTok" : isGDrive ? "Google Drive" : "YouTube";
 
   return createPortal(
     <div
@@ -55,7 +63,7 @@ export function VideoModal({ video, onClose }: VideoModalProps) {
     >
       <div
         className={`w-full rounded-2xl border border-[var(--border-color)] bg-[var(--bg-surface)] overflow-hidden shadow-2xl ${
-          isTikTok ? "max-w-[380px]" : "max-w-4xl"
+          isVertical ? "max-w-[380px]" : "max-w-4xl"
         }`}
         onClick={(e) => e.stopPropagation()}
       >
@@ -70,7 +78,7 @@ export function VideoModal({ video, onClose }: VideoModalProps) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 h-9 px-3 rounded-lg border border-[var(--border-color)] text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition"
             >
-              <span>{isTikTok ? "TikTok" : "YouTube"}</span>
+              <span>{platformLabel}</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
             <button
@@ -86,7 +94,7 @@ export function VideoModal({ video, onClose }: VideoModalProps) {
 
         <div
           className={`relative w-full bg-black ${
-            isTikTok ? "aspect-[9/16] max-h-[78vh] mx-auto" : "aspect-video"
+            isVertical ? "aspect-[9/16] max-h-[78vh] mx-auto" : "aspect-video"
           }`}
         >
           <iframe

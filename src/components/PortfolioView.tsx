@@ -64,6 +64,8 @@ const UI_COPY = {
     groupVisualLabel: "YouTube, AI Products & Studio",
     playPreview: "Play Video",
     playReel: "Watch Reel",
+    watchIntro: "Intro Showreel (59s)",
+    introModalTitle: "Fadli — 59s Creative Producer Intro Showreel",
     openChannel: "Open Source",
     expTitle: "Experience &",
     expTitleItalic: "Track Record",
@@ -105,6 +107,8 @@ const UI_COPY = {
     groupVisualLabel: "YouTube, Produk AI & Studio",
     playPreview: "Putar Video",
     playReel: "Putar Reel",
+    watchIntro: "Intro Showreel (59d)",
+    introModalTitle: "Fadli — Video Intro Portofolio (59 Detik)",
     openChannel: "Buka Tautan",
     expTitle: "Pengalaman &",
     expTitleItalic: "Rekam Jejak",
@@ -232,15 +236,15 @@ function CaseStudyCard({
             </div>
           )}
 
-          {(cs.tiktokId || cs.primaryUrl || (cs.extraLinks && cs.extraLinks.length > 0)) && (
+          {(cs.tiktokId || cs.gdriveId || cs.primaryUrl || (cs.extraLinks && cs.extraLinks.length > 0)) && (
             <div className="flex flex-wrap gap-2">
-              {cs.tiktokId && (
+              {(cs.tiktokId || cs.gdriveId) && (
                 <button
                   type="button"
                   onClick={() =>
                     onPlayVideo({
-                      platform: "tiktok",
-                      id: cs.tiktokId!,
+                      platform: cs.gdriveId ? "gdrive" : "tiktok",
+                      id: (cs.gdriveId || cs.tiktokId)!,
                       title: pickText(cs.title, locale),
                       sourceUrl: cs.primaryUrl,
                     })
@@ -257,7 +261,7 @@ function CaseStudyCard({
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`inline-flex items-center gap-1 h-8 px-3 rounded-lg text-xs font-semibold transition ${
-                    cs.tiktokId
+                    cs.tiktokId || cs.gdriveId
                       ? "border border-[var(--border-color)] bg-[var(--bg-page)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
                       : "bg-[var(--accent-soft)] text-[var(--accent)] hover:opacity-85"
                   }`}
@@ -591,6 +595,22 @@ export function PortfolioView({ initialData }: PortfolioViewProps) {
                 >
                   <FileText className="w-4 h-4" />
                   <span>{copy.downloadCv}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setActiveVideo({
+                      platform: "gdrive",
+                      id: "1ouvNjZ5Mr6ekwt-8p2rLVUfpDO8mtPdh",
+                      title: copy.introModalTitle,
+                      sourceUrl:
+                        "https://drive.google.com/file/d/1ouvNjZ5Mr6ekwt-8p2rLVUfpDO8mtPdh/view?usp=sharing",
+                    })
+                  }
+                  className="inline-flex items-center justify-center gap-2 h-11 px-4 sm:px-5 rounded-xl border border-[var(--accent)]/60 bg-[var(--bg-surface)] hover:border-[var(--accent)] text-[var(--text-primary)] text-sm font-semibold cursor-pointer transition"
+                >
+                  <Play className="w-4 h-4 text-[var(--accent)] fill-current" />
+                  <span>{copy.watchIntro}</span>
                 </button>
                 <a
                   href="#contact"

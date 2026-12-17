@@ -113,6 +113,46 @@
   ],
   "caseStudies": [
     {
+      "id": "cs-intro-showreel",
+      "category": "short-form",
+      "visualVariant": "reel-frame",
+      "reelMeta": {
+        "handle": "@vadlycv.my.id • 59s",
+        "hookCue": {
+          "en": "60fps Intro Showreel",
+          "id": "Video Intro 60fps"
+        },
+        "durationLabel": "59s • 1080×1920",
+        "ratioLabel": "Intro Showreel",
+        "aspectNote": {
+          "en": "Personal 59-second creative producer reel: Hoki Jaya Motor, Live Ops, SanDisk, AI Drama & 285+ edits.",
+          "id": "Video pengenalan 59 detik berisi rekam jejak Hoki Jaya Motor, Live Ops, SanDisk, Drama AI & 285+ proyek."
+        }
+      },
+      "visible": true,
+      "featured": true,
+      "tag": {
+        "en": "Intro Showreel • 60 FPS Vertical",
+        "id": "Video Intro • 60 FPS Vertikal"
+      },
+      "title": {
+        "en": "Creative Producer & Video Editor — 59s Intro Showreel",
+        "id": "Creative Producer & Video Editor — Video Intro 59 Detik"
+      },
+      "summary": {
+        "en": "59-second self-directed vertical showreel uniting verified growth metrics (118.1K+ TikTok, 10M+ views, 31.7K Live views), commercial product shoots, AI short drama post-production, and Adobe Podcast studio audio.",
+        "id": "Video perkenalan vertikal 59 detik yang merangkum metrik nyata (118,1K+ TikTok, 10 Jt+ views, 31,7K views Live), iklan produk, drama AI, dan audio studio Adobe Podcast."
+      },
+      "impact": {
+        "en": "5+ yrs & 285+ edits",
+        "id": "5+ thn & 285+ proyek"
+      },
+      "thumbnail": "",
+      "gdriveId": "1ouvNjZ5Mr6ekwt-8p2rLVUfpDO8mtPdh",
+      "primaryUrl": "https://drive.google.com/file/d/1ouvNjZ5Mr6ekwt-8p2rLVUfpDO8mtPdh/view?usp=sharing",
+      "tools": ["Premiere Pro", "CapCut Pro", "After Effects", "Remotion 60fps"]
+    },
+    {
       "id": "cs-hjm-growth",
       "category": "short-form",
       "visualVariant": "reel-frame",

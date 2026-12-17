@@ -57,6 +57,7 @@ export interface CaseStudyItem {
   thumbnail: string;
   youtubeId?: string;
   tiktokId?: string;
+  gdriveId?: string;
   primaryUrl?: string;
   extraLinks?: CaseStudyLink[];
   tools: string[];
