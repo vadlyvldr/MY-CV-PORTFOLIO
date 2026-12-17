@@ -370,6 +370,31 @@
       "tools": ["CapCut", "Cross-Platform Formatting", "Canva"]
     },
     {
+      "id": "cs-kaizen-capcut-pro",
+      "category": "short-form",
+      "visualVariant": "image",
+      "visible": true,
+      "featured": true,
+      "tag": {
+        "en": "CapCut Desktop Pro • On-Camera & F&B Reel",
+        "id": "CapCut Desktop Pro • On-Camera & Konten F&B"
+      },
+      "title": {
+        "en": "Kaizen 24H Campaign — Multi-Track Edit & On-Camera Delivery",
+        "id": "Kampanye Kaizen 24 Jam — Editing Multi-Track & Presentasi Kamera"
+      },
+      "summary": {
+        "en": "Directed and edited a 62-second vertical campaign for F&B brand Kaizen combining wireless lapel-mic talking-head presentation with multi-layer B-roll cutaways, custom sound design (-10 dB audio ducking, 1.1s fade envelopes, SFX cues), and stylized Indonesian captions in CapCut Desktop Pro.",
+        "id": "Memandu presentasi langsung depan kamera (mikrofon clip-on) sekaligus menyunting video vertikal 62 detik untuk brand F&B Kaizen di CapCut Desktop Pro: memadukan B-roll interior/signage, sound design SFX multi-track (-10 dB dengan fade-in 1,1 detik), serta subtitle dinamis."
+      },
+      "impact": {
+        "en": "On-camera + multi-track post",
+        "id": "Talent on-camera + multi-track post"
+      },
+      "thumbnail": "/images/capcut-kaizen-timeline.jpg",
+      "tools": ["CapCut Desktop Pro", "On-Camera Hosting", "SFX & Audio Ducking", "B-Roll Layering"]
+    },
+    {
       "id": "cs-tiktok-live-host",
       "category": "youtube",
       "visualVariant": "image",
